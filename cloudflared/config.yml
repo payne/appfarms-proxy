@@ -1,0 +1,7 @@
+tunnel: appfarms-tunnel
+credentials-file: /etc/cloudflared/credentials.json
+
+ingress:
+  - hostname: 1.appfarms.org
+    service: http://oauth2-proxy:4180
+  - service: http_status:404

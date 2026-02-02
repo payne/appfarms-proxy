@@ -1,0 +1,8 @@
+[2026/02/01 22:27:10] [validator.go:29] using authenticated emails file /config/authorized_gmails.txt
+  "email": "matt.payne.ham@gmail.com",
+  "email": "matt.n3pay@gmail.com",
+  "email": "24davistg@gmail.com",
+  "email": "deschreck@yahoo.com",
+  "email": "evaddnomaid@gmail.com",
+  "email": "gabrielgutierrez1991@gmail.com",
+  "email": "jhcsecurity@gmail.com",
